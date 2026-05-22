@@ -1,0 +1,21 @@
+{
+  "name": "ai-variety-netlify-only",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "netlify dev",
+    "vite": "vite --host 0.0.0.0",
+    "build": "vite",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "vite": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "openai": "latest",
+    "netlify-cli": "latest"
+  },
+  "devDependencies": {}
+}
